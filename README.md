@@ -54,7 +54,7 @@ Optional: pass a custom data directory as the first argument (`java -cp out quiz
 
 ## UML Class Diagram
 
-See ![docs/uml-class-diagram.png](docs/uml-class-diagram.png) (source in [docs/uml-class-diagram.puml](docs/uml-class-diagram.puml)).
+![docs/uml-class-diagram.png](docs/uml-class-diagram.png) (source in [docs/uml-class-diagram.puml]
 
 ## Screenshots
 
